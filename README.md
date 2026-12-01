@@ -47,7 +47,7 @@ Un notebook por video, en `notebooks/`. Se agregan a medida que se publican los 
 | 4 | Copias y vistas | [`04-copias-vistas.ipynb`](notebooks/04-copias-vistas.ipynb) | [Ver](https://youtu.be/QMNFOZYdMZw) |
 | 5 | Ufuncs y agregaciones: aparece la curva de luz | [`05-ufuncs-agregaciones.ipynb`](notebooks/05-ufuncs-agregaciones.ipynb) | Enlace próximamente |
 | 6 | Broadcasting | [`06-broadcasting.ipynb`](notebooks/06-broadcasting.ipynb) | Enlace próximamente |
-| 7 | Datos faltantes | Próximamente | Próximamente |
+| 7 | Datos faltantes | [`07-datos-faltantes.ipynb`](notebooks/07-datos-faltantes.ipynb) | Enlace próximamente |
 | 8 | Números aleatorios | Próximamente | Próximamente |
 
 Al final de cada sección de cada notebook hay **prompts de profundización**: preguntas para hacerle
